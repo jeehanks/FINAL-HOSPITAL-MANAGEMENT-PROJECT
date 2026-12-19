@@ -1,9 +1,15 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Class Diagram" id="hosp1">
-    <mxGraphModel dx="-1619" dy="-52" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="-147" dy="602" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="jVipyYjZb5kxkk678ub4-4" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#f7f9fb;strokeColor=#b6c2cf;dashed=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=15;fontColor=#34495e;" value="Appointments, Queue &amp; Consultation" vertex="1">
+          <mxGeometry height="648" width="770" x="4060" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="jVipyYjZb5kxkk678ub4-3" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#f7f9fb;strokeColor=#b6c2cf;dashed=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=15;fontColor=#34495e;" value="People &amp; Access" vertex="1">
+          <mxGeometry height="648" width="1310" x="2710" y="680" as="geometry" />
+        </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="person (abstract)" vertex="1">
           <mxGeometry height="146" width="160" x="3250" y="740" as="geometry" />
         </mxCell>
@@ -127,7 +133,7 @@
           <mxGeometry height="26" width="160" y="94" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-37" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Appointment" vertex="1">
-          <mxGeometry height="86" width="160" x="4300" y="1040" as="geometry" />
+          <mxGeometry height="86" width="160" x="4320" y="880" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-38" parent="mEUY9ANKYadP1ACt-TcR-37" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
           <mxGeometry height="26" width="160" y="26" as="geometry" />
@@ -139,7 +145,7 @@
           <mxGeometry height="26" width="160" y="60" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-41" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="patientQueue" vertex="1">
-          <mxGeometry height="86" width="160" x="4440" y="1170" as="geometry" />
+          <mxGeometry height="86" width="160" x="4460" y="1010" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-42" parent="mEUY9ANKYadP1ACt-TcR-41" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
           <mxGeometry height="26" width="160" y="26" as="geometry" />
@@ -151,7 +157,7 @@
           <mxGeometry height="26" width="160" y="60" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-45" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Consultation" vertex="1">
-          <mxGeometry height="86" width="160" x="4140" y="1170" as="geometry" />
+          <mxGeometry height="86" width="160" x="4160" y="1010" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-46" parent="mEUY9ANKYadP1ACt-TcR-45" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
           <mxGeometry height="26" width="160" y="26" as="geometry" />
@@ -163,7 +169,7 @@
           <mxGeometry height="26" width="160" y="60" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-49" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value=" Pharmacy " vertex="1">
-          <mxGeometry height="86" width="160" x="4680" y="1050" as="geometry" />
+          <mxGeometry height="86" width="160" x="3580" y="1690" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-50" parent="mEUY9ANKYadP1ACt-TcR-49" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
           <mxGeometry height="26" width="160" y="26" as="geometry" />
@@ -175,7 +181,7 @@
           <mxGeometry height="26" width="160" y="60" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-53" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Billing " vertex="1">
-          <mxGeometry height="86" width="160" x="4320" y="1480" as="geometry" />
+          <mxGeometry height="86" width="160" x="4300" y="1760" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-54" parent="mEUY9ANKYadP1ACt-TcR-53" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
           <mxGeometry height="26" width="160" y="26" as="geometry" />
@@ -187,7 +193,7 @@
           <mxGeometry height="26" width="160" y="60" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-57" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Reports " vertex="1">
-          <mxGeometry height="86" width="160" x="4610" y="1480" as="geometry" />
+          <mxGeometry height="86" width="160" x="4590" y="1760" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-58" parent="mEUY9ANKYadP1ACt-TcR-57" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ field: type" vertex="1">
           <mxGeometry height="26" width="160" y="26" as="geometry" />
@@ -199,7 +205,7 @@
           <mxGeometry height="26" width="160" y="60" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-61" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Reporting&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ field: Type&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ method(): Type&lt;/p&gt;" vertex="1">
-          <mxGeometry height="90" width="160" x="4460" y="1350" as="geometry" />
+          <mxGeometry height="90" width="160" x="4440" y="1630" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-62" edge="1" parent="1" source="mEUY9ANKYadP1ACt-TcR-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="mEUY9ANKYadP1ACt-TcR-1">
           <mxGeometry relative="1" as="geometry" />
