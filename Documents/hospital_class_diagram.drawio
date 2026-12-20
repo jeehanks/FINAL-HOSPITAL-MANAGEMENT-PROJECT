@@ -1,10 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Class Diagram" id="hosp1">
-<<<<<<< HEAD
-    <mxGraphModel dx="8009" dy="3518" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
-=======
-    <mxGraphModel dx="527" dy="190" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
->>>>>>> 479707219789b821c85dc707b0a65e70e84e40f0
+    <mxGraphModel dx="43" dy="-25" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -210,7 +206,7 @@
           <mxGeometry height="23" width="290" y="146" as="geometry" />
         </mxCell>
         <mxCell id="ICaJO9FvZSFvmwPNAjq3-69" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;" value="ScheduleBook" vertex="1">
-          <mxGeometry height="140" width="290" x="2190.814814814815" y="1723.4814814814813" as="geometry" />
+          <mxGeometry height="150" width="290" x="2190.814814814815" y="1723.4814814814813" as="geometry" />
         </mxCell>
         <mxCell id="ICaJO9FvZSFvmwPNAjq3-70" parent="ICaJO9FvZSFvmwPNAjq3-69" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" value="-Map&amp;lt;Doctor, List&amp;lt;TimeSlot&amp;gt;&amp;gt; slots" vertex="1">
           <mxGeometry height="23" width="290" y="26" as="geometry" />
@@ -219,7 +215,7 @@
           <mxGeometry height="8" width="290" y="49" as="geometry" />
         </mxCell>
         <mxCell id="ICaJO9FvZSFvmwPNAjq3-72" parent="ICaJO9FvZSFvmwPNAjq3-69" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" value="+add(Appointment)&lt;br&gt;+remove(Appointment)&lt;br&gt;+isFree(Doctor, TimeSlot) boolean&lt;br&gt;+getAppointments(Doctor, LocalDate) List&amp;lt;Appointment&amp;gt;&lt;br&gt;+getFreeSlots(Doctor, LocalDate) List&amp;lt;TimeSlot&amp;gt;" vertex="1">
-          <mxGeometry height="83" width="290" y="57" as="geometry" />
+          <mxGeometry height="93" width="290" y="57" as="geometry" />
         </mxCell>
         <mxCell id="ICaJO9FvZSFvmwPNAjq3-73" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;" value="TimeSlot" vertex="1">
           <mxGeometry height="95" width="290" x="2560.814814814815" y="1723.4814814814813" as="geometry" />
