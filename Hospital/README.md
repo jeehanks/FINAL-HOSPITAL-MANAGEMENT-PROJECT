@@ -1,23 +1,18 @@
-# Smart Hospital Management System
+## Getting Started
 
-## Structure
-- `src/hospital/model`      entities and enums, grouped by topic:
-    - `person` (Person, Staff, Patient and the 5 staff roles)
-    - `setup` (Department, HospitalSettings)
-    - `appointment`, `queue`, `clinical`, `pharmacy`, `billing`
-- `src/hospital/service`    business logic (Management classes)
-- `src/hospital/repository` file storage
-- `src/hospital/exception`  custom exceptions
-- `src/hospital/gui`        Swing screens
-- `test/`                   unit and integration tests
-- `data/`                   runtime data files
+Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
 
-Every file has an `// Owner: M1..M4` comment.
+## Folder Structure
 
-## Rules
-- `gui` calls `service`. `service` uses `model` and `repository`.
-- `model` and `service` never import anything from `gui`.
+The workspace contains two folders by default, where:
 
-## Build and run
-    javac -d out $(find src -name "*.java")
-    java -cp out hospital.Main
+- `src`: the folder to maintain sources
+- `lib`: the folder to maintain dependencies
+
+Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+
+> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+
+## Dependency Management
+
+The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
