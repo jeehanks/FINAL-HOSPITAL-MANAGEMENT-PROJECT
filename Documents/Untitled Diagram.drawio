@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Class Diagram" id="hosp1">
-    <mxGraphModel dx="1028" dy="947" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="-198" dy="580" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -8,7 +8,7 @@
           <mxGeometry height="648" width="770" x="4080" y="1690" as="geometry" />
         </mxCell>
         <mxCell id="jVipyYjZb5kxkk678ub4-3" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#f7f9fb;strokeColor=#b6c2cf;dashed=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=15;fontColor=#34495e;" value="People &amp; Access" vertex="1">
-          <mxGeometry height="648" width="1310" x="2370" y="660" as="geometry" />
+          <mxGeometry height="648" width="1310" x="2640" y="681" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="person (abstract)" vertex="1">
           <mxGeometry height="146" width="160" x="3250" y="740" as="geometry" />
