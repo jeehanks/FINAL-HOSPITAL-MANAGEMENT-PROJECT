@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Class Diagram" id="hosp1">
-    <mxGraphModel dx="462" dy="517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="-422" dy="480" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -8,7 +8,7 @@
           <mxGeometry height="648" width="770" x="4080" y="1690" as="geometry" />
         </mxCell>
         <mxCell id="jVipyYjZb5kxkk678ub4-3" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#f7f9fb;strokeColor=#b6c2cf;dashed=1;verticalAlign=top;align=left;spacingLeft=14;spacingTop=6;fontStyle=1;fontSize=15;fontColor=#34495e;" value="People &amp; Access" vertex="1">
-          <mxGeometry height="648" width="1310" x="1960" y="748" as="geometry" />
+          <mxGeometry height="648" width="1310" x="2600" y="686" as="geometry" />
         </mxCell>
         <mxCell id="mEUY9ANKYadP1ACt-TcR-1" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="person (abstract)" vertex="1">
           <mxGeometry height="146" width="160" x="3250" y="740" as="geometry" />
@@ -344,12 +344,12 @@
             <mxPoint x="4760" y="1320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3G18ZFAC6db5avFe67zp-78" connectable="0" parent="3G18ZFAC6db5avFe67zp-75" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1..*" vertex="1">
+        <mxCell id="3G18ZFAC6db5avFe67zp-78" connectable="0" parent="3G18ZFAC6db5avFe67zp-75" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
           <mxGeometry relative="1" x="-0.65" y="-4" as="geometry">
             <mxPoint x="-86" y="-86" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3G18ZFAC6db5avFe67zp-79" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+        <mxCell id="3G18ZFAC6db5avFe67zp-79" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1..*" vertex="1">
           <mxGeometry height="30" width="60" x="4960" y="1300" as="geometry" />
         </mxCell>
         <mxCell id="3G18ZFAC6db5avFe67zp-81" edge="1" parent="1" source="mEUY9ANKYadP1ACt-TcR-18" style="endArrow=none;html=1;edgeStyle=orthogonalEdgeStyle;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="3G18ZFAC6db5avFe67zp-39" value="">
@@ -363,11 +363,15 @@
             <mxPoint x="5040" y="1370" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3G18ZFAC6db5avFe67zp-82" connectable="0" parent="3G18ZFAC6db5avFe67zp-81" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="parent" vertex="1">
-          <mxGeometry relative="1" x="-1" as="geometry" />
+        <mxCell id="3G18ZFAC6db5avFe67zp-84" connectable="0" parent="3G18ZFAC6db5avFe67zp-81" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.9774" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="3G18ZFAC6db5avFe67zp-83" connectable="0" parent="3G18ZFAC6db5avFe67zp-81" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="child" vertex="1">
-          <mxGeometry relative="1" x="1" as="geometry" />
+        <mxCell id="3G18ZFAC6db5avFe67zp-85" connectable="0" parent="3G18ZFAC6db5avFe67zp-81" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1..*" vertex="1">
+          <mxGeometry relative="1" x="0.9516" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
