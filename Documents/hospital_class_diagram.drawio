@@ -1,6 +1,10 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Class Diagram" id="hosp1">
+<<<<<<< HEAD
     <mxGraphModel dx="8009" dy="3518" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+=======
+    <mxGraphModel dx="527" dy="190" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+>>>>>>> 479707219789b821c85dc707b0a65e70e84e40f0
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
