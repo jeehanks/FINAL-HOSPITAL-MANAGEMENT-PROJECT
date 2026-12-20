@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Class Diagram" id="hosp1">
-    <mxGraphModel dx="-1655" dy="-68" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="-1073" dy="190" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -279,7 +279,7 @@
           <mxGeometry height="86" width="220" y="68" as="geometry" />
         </mxCell>
         <mxCell id="3G18ZFAC6db5avFe67zp-30" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="timeSlot" vertex="1">
-          <mxGeometry height="94" width="160" x="4210" y="1471" as="geometry" />
+          <mxGeometry height="94" width="160" x="4230" y="1400" as="geometry" />
         </mxCell>
         <mxCell id="3G18ZFAC6db5avFe67zp-31" parent="3G18ZFAC6db5avFe67zp-30" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ free: boolean" vertex="1">
           <mxGeometry height="26" width="160" y="30" as="geometry" />
