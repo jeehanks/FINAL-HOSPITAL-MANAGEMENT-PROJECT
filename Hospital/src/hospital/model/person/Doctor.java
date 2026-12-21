@@ -1,4 +1,4 @@
-package hospital.model.person;
+package src.hospital.model.person;
 
 // Owner: M2
 public class Doctor extends Staff {
