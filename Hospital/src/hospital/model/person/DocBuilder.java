@@ -1,5 +1,8 @@
 package hospital.model.person;
 
-public class DocBuilder {
+public class DocBuilder extends PersonBuilder{
+    public DoctorBuilder(){
+
+    }
 
 }
