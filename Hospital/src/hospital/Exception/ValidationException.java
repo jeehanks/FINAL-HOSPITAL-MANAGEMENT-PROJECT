@@ -1,5 +1,6 @@
-package hospital.exception;
+package com.hospital.exception;
 
-// Owner: M1
+/** Business rule violation (invalid data, duplicates, illegal state). */
 public class ValidationException extends HospitalException {
+    public ValidationException(String message) { super(message); }
 }

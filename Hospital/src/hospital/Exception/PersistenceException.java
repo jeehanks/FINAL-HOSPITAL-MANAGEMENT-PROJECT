@@ -1,5 +1,6 @@
-package hospital.exception;
+package com.hospital.exception;
 
-// Owner: M1
+/** File missing/corrupt/unwritable. */
 public class PersistenceException extends HospitalException {
+    public PersistenceException(String message, Throwable cause) { super(message, cause); }
 }
