@@ -1,5 +1,18 @@
 package hospital.model.billing;
 
-// Owner: M4
+// Owner: Jehan
 public class InvoiceItem {
+    private String description;
+    private int qty;
+    private double unitPrice;
+
+    public InvoiceItem(String description, int qty, double unitPrice) {
+        this.description = description;
+        this.qty = qty;
+        this.unitPrice = unitPrice;
+    }
+    
+    public double getAmountPrice(){
+        return qty*unitPrice;
+    }
 }
