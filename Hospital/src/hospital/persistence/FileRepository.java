@@ -1,6 +1,6 @@
-package hospital.persistence;
+package src.hospital.persistence;
 
-import hospital.Exception.PersistenceException;
+import src.hospital.Exception.PersistenceException;
 
 import java.io.*;
 import java.nio.file.*;
