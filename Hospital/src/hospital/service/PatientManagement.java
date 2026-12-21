@@ -1,6 +1,6 @@
 package src.hospital.service;
 
-import src.hospital.exception.ValidationException;
+import src.hospital.Exception.ValidationException;
 import src.hospital.model.*;
 import src.hospital.persistence.Repository;
 import src.hospital.security.AuthManagement;
