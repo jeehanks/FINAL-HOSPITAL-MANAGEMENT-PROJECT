@@ -22,8 +22,13 @@ public class AppointmentManagement {
         if (this.schedule().isSlotFree())
             return true;
     }
-    public TimeSlot reschedule(timeSlot){
-        return timeSlot;
+    public int reschedule(Appointment appoint){
+        int[] freeSlots=this.schedule.getFreeSlots();
+        if (freeSlots.length!=0){
+            schedule.addAppointmentAt(freeSlots[0],appoint );
+        }
+        
+        return freeSlots[0];
 
     }
     
@@ -43,12 +48,10 @@ public class AppointmentManagement {
             Appointment appoint = new Appointment( this.id , AvtimeSlot , doctor , patient );
 
         }
-
-
-
         this.schedule.add(appoint);
         return true;
         
 
     }
+
 }

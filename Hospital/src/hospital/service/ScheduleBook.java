@@ -22,6 +22,15 @@ public class ScheduleBook {
         return this.appoints[index];
     }
 
+    public boolean addAppointmentAt(int index, Appointment Appoint) {
+        if (index < 0 || index >= this.appoints.length) {
+            return false;
+        }
+        
+        this.appoints[index]=Appoint;
+        return true ;
+    }
+
     public boolean clearSlot(int index) {
         if (index < 0 || index >= appoints.length) {
             return false;
@@ -30,8 +39,8 @@ public class ScheduleBook {
         return true;
     }
 
-    public String[] getFreeSlots(){
-        String[] freeSlots ;
+    public int[] getFreeSlots(){
+        int[] freeSlots ;
         int j= 0;
         for(int i =0; i<appoints.length; i++){
             if (appoints[i]==null){
