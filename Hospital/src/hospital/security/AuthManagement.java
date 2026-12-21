@@ -1,6 +1,6 @@
 package src.hospital.security;
 
-import src.hospital.exception.*;
+import src.hospital.Exception.*;
 import src.hospital.model.*;
 import src.hospital.persistence.Repository;
 
