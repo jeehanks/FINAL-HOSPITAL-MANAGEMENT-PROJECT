@@ -1,8 +1,7 @@
-package src.hospital.gui;
+package hospital.gui;
 
-import src.hospital.facade.HospitalFacade;
-import src.hospital.model.person.Role;
-
+import hospital.facade.HospitalFacade;
+import hospital.model.person.Role;
 
 import javax.swing.JComponent;
 import java.util.Set;

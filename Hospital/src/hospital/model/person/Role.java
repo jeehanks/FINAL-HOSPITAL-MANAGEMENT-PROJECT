@@ -1,4 +1,4 @@
-package src.hospital.model.person;
+package hospital.model.person;
 
 public enum Role {
     ADMIN("Administrator"), RECEPTIONIST("Receptionist"), DOCTOR("Doctor"), PHARMACIST("Pharmacist"), ACCOUNTANT("Accountant");

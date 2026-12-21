@@ -1,9 +1,9 @@
-package src.hospital.facade;
+package hospital.facade;
 
-import src.hospital.model.person.*;
-import src.hospital.persistence.*;
-import src.hospital.security.*;
-import src.hospital.service.PatientManagement;
+import hospital.model.person.*;
+import hospital.persistence.*;
+import hospital.security.*;
+import hospital.service.PatientManagement;
 
 /**
  * FACADE pattern: the single entry point the GUI talks to. It wires

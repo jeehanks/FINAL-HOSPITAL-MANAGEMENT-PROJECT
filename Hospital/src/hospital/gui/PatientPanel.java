@@ -1,11 +1,8 @@
-package src.hospital.gui;
+package hospital.gui;
 
-import src.hospital.Exception.HospitalException;
-import src.hospital.facade.HospitalFacade;
-import src.hospital.model.person.Patient;
-
-
-
+import hospital.Exception.HospitalException;
+import hospital.facade.HospitalFacade;
+import hospital.model.person.*;
 
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
@@ -31,10 +28,8 @@ public class PatientPanel extends JPanel {
 
     public PatientPanel(HospitalFacade f) {
         this.f = f;
-        // Authentication data is supplied by the facade, but its AuthManagement
-        // type is not available in this build. Keep patient controls visible so
-        // this panel can compile and use facade-level authorization instead.
-        boolean canEdit = true;
+        Role r = f.auth().getCurrentUser().getRole();
+        boolean canEdit = r == Role.ADMIN || r == Role.RECEPTIONIST;
         setLayout(new BorderLayout(0, 12)); setBackground(Ui.BG); setBorder(BorderFactory.createEmptyBorder(16, 20, 16, 20));
 
         JPanel bar = new JPanel(new FlowLayout(FlowLayout.LEFT, 10, 0)); bar.setOpaque(false);
