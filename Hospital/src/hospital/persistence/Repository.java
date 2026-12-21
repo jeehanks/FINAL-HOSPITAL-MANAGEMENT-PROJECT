@@ -6,7 +6,10 @@ import java.util.Optional;
 /** Storage abstraction (DIP): services depend on this, never on files. */
 public interface Repository<T extends Identifiable> {
     void save(T item);
+
     Optional<T> findById(String id);
+
     List<T> findAll();
+
     void delete(String id);
 }
