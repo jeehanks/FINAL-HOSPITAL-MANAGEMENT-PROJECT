@@ -6,26 +6,23 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-
 // Owner: Jehan
 public class Invoice implements Identifiable {
     private String id;
     private Appointment appointment;
-    private InvoiceStatus status;
+    private InvoiceState state;
     private List<InvoiceItem> items;
-    private Payment payment;
+    private List<Payment> payments = new ArrayList<>();
     private DiscountPolicy discountStrategy = new NoDiscountStrategy();
 
-   public Invoice(InvoiceBuilder builder) {
-   this.id = builder.getId();
-   this.appointment = builder.getAppointment();
-    this.items = new ArrayList<>(builder.getItems());
-    this.status = InvoiceStatus.UNPAID;
-}
+    public Invoice(InvoiceBuilder builder) {
+        this.id = builder.getId();
+        this.appointment = builder.getAppointment();
+        this.items = new ArrayList<>(builder.getItems());
+        this.state = new UnpaidState();
+    }
+
     public void setDiscountStrategy(DiscountPolicy strategy) {
-        if (status == InvoiceStatus.PAID) {
-            throw new IllegalStateException("Cannot change discount on a PAID invoice");
-        }
         this.discountStrategy = Objects.requireNonNull(strategy);
     }
 
@@ -38,50 +35,60 @@ public class Invoice implements Identifiable {
     public double getTotal() {
         return getSubtotal() - getDiscountAmount();
     }
-    
-public double getSubtotal(){
-    double subtotal = 0.0;
-for (InvoiceItem item: items){
-    subtotal += item.getAmountPrice();    
-}
-return subtotal;}
 
-public double getPaid(){
-    double paid = payment.getAmount();
- return paid;
-}
+    public double getSubtotal() {
+        double subtotal = 0.0;
+        for (InvoiceItem item : items) {
+            subtotal += item.getAmountPrice();
+        }
+        return subtotal;
+    }
 
-public double getRemaining(){
-    double remaining = 0.0;
-    if (getTotal() > getPaid()){
- remaining = getTotal() - getPaid();
-return remaining;}
-    else return 0.0;}
+    public double getPaid() {
+        double paid = 0.0;
+        for (Payment payment : payments) {
+            if (payment != null) {
+                paid += payment.getAmount();
+            }
+        }
+        return paid;
+    }
 
+    public double getRemaining() {
+        double remaining = 0.0;
+        if (getTotal() > getPaid()) {
+            remaining = getTotal() - getPaid();
+            return remaining;
+        } else {
+            return 0.0;
+        }
+    }
 
-public void addPayment(Payment payment){}
+    public void addPayment(Payment payment) {
+        state.addPayment(this, payment);
+    }
 
-// SETTERS & GETTERS
+    // SETTERS & GETTERS
 
     @Override
     public String getId() {
- return this.id;
+        return this.id;
     }
 
     public Appointment getAppointment() {
         return appointment;
     }
 
-    public InvoiceStatus getStatus() {
-        return status;
+    public InvoiceState getState() {
+        return state;
     }
 
     public List<InvoiceItem> getItems() {
         return items;
     }
 
-    public Payment getPayment() {
-        return payment;
+    public List<Payment> getPayments() {
+        return payments;
     }
 
     public void setId(String id) {
@@ -92,16 +99,19 @@ public void addPayment(Payment payment){}
         this.appointment = appointment;
     }
 
-    public void setStatus(InvoiceStatus status) {
-        this.status = status;
+    public void setState(InvoiceState state) {
+        this.state = state;
     }
 
     public void setItems(List<InvoiceItem> items) {
         this.items = items;
     }
 
-    public void setPayment(Payment payment) {
-        this.payment = payment;
+    public void setPayments(List<Payment> payments) {
+        this.payments = payments;
     }
-    
+
+    void recordPayment(Payment payment) {
+        this.payments.add(payment);
+    }
 }
