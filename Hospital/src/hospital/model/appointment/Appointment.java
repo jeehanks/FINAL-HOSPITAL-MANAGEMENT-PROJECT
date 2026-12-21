@@ -1,8 +1,5 @@
 package hospital.model.appointment;
 
-import java.util.ArrayList;
-
+// Owner: M2
 public class Appointment {
-    private ArrayList<Appointment> names = new ArrayList<>();
-
 }
