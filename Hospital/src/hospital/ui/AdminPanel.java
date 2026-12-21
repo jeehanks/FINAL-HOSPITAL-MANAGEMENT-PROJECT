@@ -1,8 +1,8 @@
-package com.hospital.ui;
+package src.hospital.ui;
 
-import com.hospital.exception.HospitalException;
-import com.hospital.facade.HospitalFacade;
-import com.hospital.model.*;
+import src.hospital.Exception.HospitalException;
+import src.hospital.facade.HospitalFacade;
+import src.hospital.model.*;
 
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;

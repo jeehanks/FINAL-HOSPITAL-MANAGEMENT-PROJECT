@@ -1,8 +1,8 @@
-package com.hospital.security;
+package src.hospital.security;
 
-import com.hospital.exception.*;
-import com.hospital.model.*;
-import com.hospital.persistence.Repository;
+import src.hospital.exception.*;
+import src.hospital.model.*;
+import src.hospital.persistence.Repository;
 
 import java.time.LocalDate;
 import java.util.*;

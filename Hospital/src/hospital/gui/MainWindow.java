@@ -1,4 +1,4 @@
-package hospital.gui;
+package src.hospital.gui;
 
 import javax.swing.JFrame;
 

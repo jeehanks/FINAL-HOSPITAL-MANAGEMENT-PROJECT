@@ -1,7 +1,7 @@
-package com.hospital.ui;
+package src.hospital.ui;
 
-import com.hospital.facade.HospitalFacade;
-import com.hospital.model.Staff;
+import src.hospital.facade.HospitalFacade;
+import src.hospital.model.Staff;
 
 import javax.swing.*;
 import java.awt.*;

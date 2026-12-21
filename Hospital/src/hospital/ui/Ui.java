@@ -1,4 +1,4 @@
-package com.hospital.ui;
+package src.hospital.ui;
 
 import javax.swing.*;
 import javax.swing.event.DocumentEvent;

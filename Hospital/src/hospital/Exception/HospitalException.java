@@ -1,4 +1,4 @@
-package com.hospital.exception;
+package src.hospital.Exception;
 
 /** Root of all application-specific errors. Unchecked so business code stays clean; the GUI catches it once per action. */
 public abstract class HospitalException extends RuntimeException {

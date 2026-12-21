@@ -1,13 +1,15 @@
-package com.hospital.facade;
+package src.hospital.facade;
 
-import com.hospital.model.*;
-import com.hospital.persistence.*;
-import com.hospital.security.*;
-import com.hospital.service.PatientManagement;
+import src.hospital.model.*;
+import src.hospital.persistence.*;
+import src.hospital.security.*;
+import src.hospital.service.PatientManagement;
 
 /**
- * FACADE pattern: the single entry point the GUI talks to. It wires repositories and services together
- * so screens never construct them (or know about files). Teammates add their services here.
+ * FACADE pattern: the single entry point the GUI talks to. It wires
+ * repositories and services together
+ * so screens never construct them (or know about files). Teammates add their
+ * services here.
  */
 public class HospitalFacade {
     private final AuthManagement auth;
@@ -15,10 +17,15 @@ public class HospitalFacade {
     private final StaffFactory staffFactory;
 
     private HospitalFacade(AuthManagement auth, PatientManagement patients, StaffFactory factory) {
-        this.auth = auth; this.patients = patients; this.staffFactory = factory;
+        this.auth = auth;
+        this.patients = patients;
+        this.staffFactory = factory;
     }
 
-    /** @throws com.hospital.exception.PersistenceException if a data file exists but cannot be read */
+    /**
+     * @throws com.hospital.exception.PersistenceException if a data file exists but
+     *                                                     cannot be read
+     */
     public static HospitalFacade open(String dataDir) {
         Repository<Staff> staffRepo = new FileRepository<>(dataDir + "/staff.dat");
         Repository<Patient> patientRepo = new FileRepository<>(dataDir + "/patients.dat");
@@ -28,9 +35,23 @@ public class HospitalFacade {
         return new HospitalFacade(auth, new PatientManagement(patientRepo, auth), factory);
     }
 
-    public AuthManagement auth() { return auth; }
-    public PatientManagement patients() { return patients; }
-    public StaffFactory staffFactory() { return staffFactory; }
-    public Staff login(String u, String p) { return auth.login(u, p); }
-    public void logout() { auth.logout(); }
+    public AuthManagement auth() {
+        return auth;
+    }
+
+    public PatientManagement patients() {
+        return patients;
+    }
+
+    public StaffFactory staffFactory() {
+        return staffFactory;
+    }
+
+    public Staff login(String u, String p) {
+        return auth.login(u, p);
+    }
+
+    public void logout() {
+        auth.logout();
+    }
 }

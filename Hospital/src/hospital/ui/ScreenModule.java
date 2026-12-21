@@ -1,7 +1,7 @@
-package com.hospital.ui;
+package src.hospital.ui;
 
-import com.hospital.facade.HospitalFacade;
-import com.hospital.model.Role;
+import src.hospital.facade.HospitalFacade;
+import src.hospital.model.Role;
 
 import javax.swing.JComponent;
 import java.util.Set;

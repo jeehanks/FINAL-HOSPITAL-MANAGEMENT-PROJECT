@@ -1,4 +1,4 @@
-package com.hospital.persistence;
+package src.hospital.persistence;
 
 import java.util.List;
 import java.util.Optional;
