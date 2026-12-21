@@ -1,5 +1,6 @@
 package hospital.model.person;
 import hospital.model.appointment.Appointment;
+import hospital.model.appointment.TimeSlot;
 import hospital.service.ScheduleBook;
 
 import java.time.LocalDateTime;
@@ -12,15 +13,18 @@ public class Doctor extends Staff {
    private ArrayList<Appointment> docSchedule = new ArrayList<>();
 
 
-   public Doctor(StaffData d , String speciality , double consultantFee){
+   public Doctor(StaffData d , String speciality , double consultantFee, ScheduleBook schedule){
         super(d);
         this.speciality=speciality;
         this.consultantFee=consultantFee;
-        docSchedule = ScheduleBook.getDocSchedule(this);
+        docSchedule = schedule.getDocSchedule(this);
 
    }
 
-   public boolean isAvailable(LocalDateTime localDateTime){
+   public boolean isAvailable(int index){
+        if (docSchedule[index]== null){
+            return true;
+        }
 
         return true;
    }

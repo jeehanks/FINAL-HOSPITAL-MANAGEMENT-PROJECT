@@ -7,31 +7,32 @@ import hospital.model.appointment.TimeSlot;
 import hospital.model.person.Doctor;
 
 // Owner: M2
-public class ScheduleBook {
-    private final Appointment[] appoints= new Appointment[TimeSlot.value().length];
+public static class ScheduleBook {
+    private static final Appointment[] appoints= new Appointment[TimeSlot.value().length];
 
-    public boolean isSlotFree(int index) {
+
+    public static boolean isSlotFree(int index) {
         return index >= 0 && index < appoints.length && appoints[index] == null;
     }
 
     
-    public Appointment getAppointmentAt(int index) {
-        if (index < 0 || index >= this.appoints.length) {
+    public static Appointment getAppointmentAt(int index) {
+        if (index < 0 || index >= appoints.length) {
             return null;
         }
-        return this.appoints[index];
+        return appoints[index];
     }
 
-    public boolean addAppointmentAt(int index, Appointment Appoint) {
-        if (index < 0 || index >= this.appoints.length) {
+    public static boolean addAppointmentAt(int index, Appointment Appoint) {
+        if (index < 0 || index >= appoints.length) {
             return false;
         }
         
-        this.appoints[index]=Appoint;
+        appoints[index]=Appoint;
         return true ;
     }
 
-    public boolean clearSlot(int index) {
+    public static boolean clearSlot(int index) {
         if (index < 0 || index >= appoints.length) {
             return false;
         }
@@ -39,7 +40,7 @@ public class ScheduleBook {
         return true;
     }
 
-    public int[] getFreeSlots(){
+    public static int[] getFreeSlots(){
         int[] freeSlots ;
         int j= 0;
         for(int i =0; i<appoints.length; i++){
@@ -52,7 +53,7 @@ public class ScheduleBook {
 
     }
 
-    public Appointment[] getDocSchedule(Doctor doctor) {
+    public static Appointment[] getDocSchedule(Doctor doctor) {
 
         Appointment[] docSchedule= new Appointment[TimeSlot.value().length];
         int j=0;
