@@ -1,4 +1,4 @@
-package hospital.model.person;
+package src.hospital.model.person;
 
 import java.time.LocalDate;
 

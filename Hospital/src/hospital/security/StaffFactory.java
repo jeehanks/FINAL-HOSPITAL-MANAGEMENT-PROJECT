@@ -1,8 +1,7 @@
-package hospital.security;
+package src.hospital.security;
 
-import hospital.Exception.ValidationException;
-import hospital.model.person.*;
-
+import src.hospital.Exception.ValidationException;
+import src.hospital.model.person.*;
 import java.util.EnumMap;
 import java.util.Map;
 import java.util.function.Function;

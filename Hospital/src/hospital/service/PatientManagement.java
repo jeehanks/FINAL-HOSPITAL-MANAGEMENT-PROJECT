@@ -1,9 +1,9 @@
-package hospital.service;
+package src.hospital.service;
 
-import hospital.Exception.ValidationException;
-import hospital.model.person.*;
-import hospital.persistence.Repository;
-import hospital.security.AuthManagement;
+import src.hospital.Exception.ValidationException;
+import src.hospital.model.person.*;
+import src.hospital.persistence.Repository;
+import src.hospital.security.AuthManagement;
 
 import java.time.LocalDate;
 import java.util.*;

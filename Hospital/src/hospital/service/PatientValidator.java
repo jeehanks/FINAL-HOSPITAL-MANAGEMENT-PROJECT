@@ -1,4 +1,4 @@
-package hospital.service;
+package src.hospital.service;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
