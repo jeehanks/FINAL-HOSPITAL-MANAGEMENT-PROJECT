@@ -1,6 +1,6 @@
 package src.hospital.ui;
 
-import src.hospital.exception.HospitalException;
+import src.hospital.Exception.HospitalException;
 import src.hospital.facade.HospitalFacade;
 
 import javax.swing.*;

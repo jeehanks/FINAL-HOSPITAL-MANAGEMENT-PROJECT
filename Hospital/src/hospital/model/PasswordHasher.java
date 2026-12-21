@@ -1,4 +1,4 @@
-package com.hospital.model;
+package src.hospital.model;
 
 import java.nio.charset.StandardCharsets;
 import java.security.*;

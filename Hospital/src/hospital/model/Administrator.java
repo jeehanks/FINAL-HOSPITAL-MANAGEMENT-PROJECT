@@ -1,4 +1,4 @@
-package com.hospital.model;
+package src.hospital.model;
 
 public class Administrator extends Staff {
     private static final long serialVersionUID = 1L;

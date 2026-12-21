@@ -1,4 +1,4 @@
-package com.hospital.model;
+package src.hospital.model;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

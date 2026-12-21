@@ -1,4 +1,4 @@
-package com.hospital.model;
+package src.hospital.model;
 
 /** Base class of all system users. Subclasses (Doctor, Receptionist, ...) only declare their role and extras. */
 public abstract class Staff extends Person {
