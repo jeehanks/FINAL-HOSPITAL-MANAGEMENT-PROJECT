@@ -1,6 +1,8 @@
 package src.hospital.model.person;
 import src.hospital.security.PasswordHasher;
 
+import hospital.security.*;;
+
 /** Base class of all system users. Subclasses (Doctor, Receptionist, ...) only declare their role and extras. */
 public abstract class Staff extends Person {
     private static final long serialVersionUID = 1L;
