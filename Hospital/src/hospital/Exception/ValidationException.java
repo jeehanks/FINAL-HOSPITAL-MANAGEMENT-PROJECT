@@ -1,4 +1,4 @@
-package src.hospital.Exception;
+package hospital.Exception;
 
 /** Business rule violation (invalid data, duplicates, illegal state). */
 public class ValidationException extends HospitalException {

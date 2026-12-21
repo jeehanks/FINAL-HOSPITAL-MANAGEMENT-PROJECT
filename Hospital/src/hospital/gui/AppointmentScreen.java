@@ -1,4 +1,4 @@
-package src.hospital.gui;
+package hospital.gui;
 
 import javax.swing.JPanel;
 

@@ -1,6 +1,6 @@
 package hospital.model.person;
 
-import src.hospital.persistence.Identifiable;
+import hospital.persistence.Identifiable;
 import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.Period;

@@ -1,4 +1,4 @@
-package src.hospital.Exception;
+package hospital.Exception;
 
 /** File missing/corrupt/unwritable. */
 public class PersistenceException extends HospitalException {
