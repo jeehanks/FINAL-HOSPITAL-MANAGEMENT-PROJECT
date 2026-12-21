@@ -1,4 +1,4 @@
-package src.hospital.gui;
+package hospital.gui;
 
 import hospital.Exception.HospitalException;
 import hospital.facade.HospitalFacade;
