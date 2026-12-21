@@ -10,14 +10,14 @@ import java.util.ArrayList;
 public class Doctor extends Staff {
    private String speciality;
    private double consultantFee;
-   private ArrayList<Appointment> docSchedule = new ArrayList<>();
+   private Appointment[] docSchedule;
 
 
-   public Doctor(StaffData d , String speciality , double consultantFee, ScheduleBook schedule){
+   public Doctor(StaffData d , String speciality , double consultantFee ){
         super(d);
         this.speciality=speciality;
         this.consultantFee=consultantFee;
-        docSchedule = schedule.getDocSchedule(this);
+        docSchedule = ScheduleBook.getDocSchedule(this);
 
    }
 

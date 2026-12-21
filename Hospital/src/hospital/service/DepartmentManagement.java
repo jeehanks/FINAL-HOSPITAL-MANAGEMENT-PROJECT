@@ -16,5 +16,6 @@ public class DepartmentManagement {
         Department deparment = new Department(this.id ,name);
         this.departments.add(department);
     }
+    public AddDoctor
 
 }
