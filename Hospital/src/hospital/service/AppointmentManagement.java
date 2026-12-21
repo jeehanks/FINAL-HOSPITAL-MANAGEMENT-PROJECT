@@ -13,42 +13,43 @@ public class AppointmentManagement {
     private ScheduleBook schedule;
 
     public AppointmentManagement(){
-       this.schedule = new ScheduleBook();
+       //this.schedule = new ScheduleBook();
 
 
         
     }
-    public boolean checkSlot(TimeSlot timeSlot){
-        if (this.schedule().isSlotFree())
+    public boolean checkSlot(int index){
+        if (ScheduleBook.isSlotFree(index))
             return true;
+        return false;
     }
     public int reschedule(Appointment appoint){
-        int[] freeSlots=this.schedule.getFreeSlots();
+        int[] freeSlots=ScheduleBook.getFreeSlots();
         if (freeSlots.length!=0){
-            schedule.addAppointmentAt(freeSlots[0],appoint );
+            ScheduleBook.addAppointmentAt(freeSlots[0],appoint );
         }
         
         return freeSlots[0];
 
     }
     
-    public boolean book(TimeSlot timeSlot , Doctor doctor, Patient patient){
+    public boolean book(int index , Doctor doctor, Patient patient){
         //check timeslot 
         //if available book it 
-        if (this.checkSlot(timeSlot)){
+        if (this.checkSlot(index)){
             this.id +=1;
-            Appointment appoint = new Appointment( this.id , timeSlot , doctor , patient );
+            Appointment appoint = new Appointment( this.id , index , doctor , patient );
 
         }
         else
         {
            //if not available 
            //reschedule
-            TimeSlot AvtimeSlot = this.reschedule();
-            Appointment appoint = new Appointment( this.id , AvtimeSlot , doctor , patient );
+            int[] AvtimeSlot = this.reschedule();
+            Appointment appoint = new Appointment( this.id , AvtimeSlot[0] , doctor , patient );
 
         }
-        this.schedule.add(appoint);
+        ScheduleBook.add(appoint);
         return true;
         
 
