@@ -1,14 +1,10 @@
-package hospital.security;
+package src.hospital.security;
 
-<<<<<<< HEAD
 import src.hospital.Exception.*;
 import src.hospital.persistence.Repository;
 import src.hospital.model.person.*;
-=======
-import hospital.Exception.*;
-import hospital.model.person.*;
-import hospital.persistence.Repository;
->>>>>>> ae21bf7e6191584d83cfcfa6eb98509e84c88ff6
+import src.hospital.security.*;
+import 
 
 import java.time.LocalDate;
 import java.util.*;
