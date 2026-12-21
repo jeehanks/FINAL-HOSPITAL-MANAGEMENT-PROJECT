@@ -8,7 +8,7 @@ import hospital.model.appointment.AppointmentStatus;
 // Owner: M2
 public class AppointmentManagement {
     private static int id = 0;
-    private TimeSlot timeSlot;
+    private  index timeSlot;
     //private AppointmentStatus status;
     private ScheduleBook schedule;
 
@@ -33,12 +33,12 @@ public class AppointmentManagement {
 
     }
     
-    public boolean book(int index , Doctor doctor, Patient patient){
+    public boolean book(int timeSlot , Doctor doctor, Patient patient){
         //check timeslot 
         //if available book it 
-        if (this.checkSlot(index)){
+        if (this.checkSlot(timeSlot)){
             this.id +=1;
-            Appointment appoint = new Appointment( this.id , index , doctor , patient );
+            Appointment appoint = new Appointment( this.id , timeSlot , doctor , patient );
 
         }
         else
@@ -53,6 +53,14 @@ public class AppointmentManagement {
         return true;
         
 
+    }
+
+    boolean cancel (Appointment appoint){
+        if (ScheduleBook.remove(appoint)){
+            return true;
+        }
+        return false;
+        
     }
 
 }

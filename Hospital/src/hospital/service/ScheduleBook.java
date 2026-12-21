@@ -64,4 +64,16 @@ public class ScheduleBook {
             }
         }
     }
+
+    public static boolean remove(Appointment appoint)
+    {
+        for (int i =0; i<appoints.length ;i++){
+            if (appoints[i].equals(appoint)){
+                appoints[i]=null;
+                return true; 
+
+            }
+        }
+        return false;
+    }
 }
