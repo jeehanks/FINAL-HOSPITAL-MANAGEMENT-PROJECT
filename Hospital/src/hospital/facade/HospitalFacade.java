@@ -3,7 +3,6 @@ package src.hospital.facade;
 import src.hospital.model.person.*;
 import src.hospital.persistence.*;
 import src.hospital.security.*;
-import src.hospital.service.AuthManagement;
 import src.hospital.service.PatientManagement;
 
 /**
