@@ -1,14 +1,13 @@
 package hospital.service;
-import hospital.model.appointment.TimeSlot;
 import hospital.model.person.Doctor;
 import hospital.model.person.Patient;
-import hospital.model.appointment.Appointment;
-import hospital.model.appointment.AppointmentStatus;
+import hospital.model.appointment.*;
+
 
 // Owner: M2
 public class AppointmentManagement {
     private static int id = 0;
-    private  index timeSlot;
+    private index timeSlot;
     //private AppointmentStatus status;
     private ScheduleBook schedule;
 
@@ -23,34 +22,31 @@ public class AppointmentManagement {
             return true;
         return false;
     }
-    public int reschedule(Appointment appoint){
+    public boolean reschedule(Appointment appoint){
         int[] freeSlots=ScheduleBook.getFreeSlots();
         if (freeSlots.length!=0){
             ScheduleBook.addAppointmentAt(freeSlots[0],appoint );
         }
         
-        return freeSlots[0];
+        return true;
 
     }
     
-    public boolean book(int timeSlot , Doctor doctor, Patient patient){
+    public int book(int timeSlot , Doctor doctor, Patient patient){
         //check timeslot 
         //if available book it 
         if (this.checkSlot(timeSlot)){
             this.id +=1;
             Appointment appoint = new Appointment( this.id , timeSlot , doctor , patient );
-
+            ScheduleBook.addAppointmentAt(timeSlot, appoint);
+            return 0;
         }
-        else
-        {
-           //if not available 
-           //reschedule
-            int[] AvtimeSlot = this.reschedule();
-            Appointment appoint = new Appointment( this.id , AvtimeSlot[0] , doctor , patient );
+        //if not available 
+        //reschedule
+        int[] freeSlots=ScheduleBook.getFreeSlots();
+        Appointment appoint = new Appointment( this.id , freeSlots[0] , doctor , patient );
 
-        }
-        ScheduleBook.add(appoint);
-        return true;
+        return 1;
         
 
     }
