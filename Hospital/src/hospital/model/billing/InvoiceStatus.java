@@ -1,6 +1,6 @@
 package hospital.model.billing;
 
-// Owner: M4
+// Owner: Jehan
 public enum InvoiceStatus {
     UNPAID, PARTIALLY_PAID, PAID
 }

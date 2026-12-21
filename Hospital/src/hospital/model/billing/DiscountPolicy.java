@@ -1,5 +1,7 @@
 package hospital.model.billing;
 
-// Owner: M4
+// Owner: Jehan
 public interface DiscountPolicy {
+   
+    public  double calculate(double amount, Invoice invoice);
 }
