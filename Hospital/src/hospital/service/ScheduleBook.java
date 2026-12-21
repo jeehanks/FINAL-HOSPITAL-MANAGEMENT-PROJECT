@@ -7,8 +7,8 @@ import hospital.model.appointment.TimeSlot;
 import hospital.model.person.Doctor;
 
 // Owner: M2
-public static class ScheduleBook {
-    private static final Appointment[] appoints= new Appointment[TimeSlot.value().length];
+public class ScheduleBook {
+    private static final Appointment[] appoints= new Appointment[4];
 
 
     public static boolean isSlotFree(int index) {
@@ -41,7 +41,7 @@ public static class ScheduleBook {
     }
 
     public static int[] getFreeSlots(){
-        int[] freeSlots ;
+        int[] freeSlots = new int[appoints.length];
         int j= 0;
         for(int i =0; i<appoints.length; i++){
             if (appoints[i]==null){
@@ -63,5 +63,17 @@ public static class ScheduleBook {
                 docSchedule[j]=appoints[i];
             }
         }
+    }
+
+    public static boolean remove(Appointment appoint)
+    {
+        for (int i =0; i<appoints.length ;i++){
+            if (appoints[i].equals(appoint)){
+                appoints[i]=null;
+                return true; 
+
+            }
+        }
+        return false;
     }
 }
