@@ -1,8 +1,10 @@
-package hospital.gui;
+package src.hospital.gui;
 
 import src.hospital.Exception.HospitalException;
 import src.hospital.facade.HospitalFacade;
-import src.hospital.model.*;
+import src.hospital.model.person.Patient;
+import src.hospital.model.person.Role;
+
 
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
