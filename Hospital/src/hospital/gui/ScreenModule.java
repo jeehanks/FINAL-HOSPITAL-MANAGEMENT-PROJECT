@@ -1,4 +1,4 @@
-package src.hospital.ui;
+package hospital.gui;
 
 import src.hospital.facade.HospitalFacade;
 import src.hospital.model.Role;
