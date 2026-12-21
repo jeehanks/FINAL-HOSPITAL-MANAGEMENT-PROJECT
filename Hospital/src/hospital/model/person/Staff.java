@@ -1,6 +1,6 @@
 package hospital.model.person;
 
-import hospital.security.*;;
+import hospital.security.*;
 
 /** Base class of all system users. Subclasses (Doctor, Receptionist, ...) only declare their role and extras. */
 public abstract class Staff extends Person {
