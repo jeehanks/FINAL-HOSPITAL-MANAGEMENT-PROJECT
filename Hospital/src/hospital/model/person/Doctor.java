@@ -11,8 +11,9 @@ public class Doctor extends Staff {
    private double consultantFee;
    private ArrayList<Appointment> docSchedule = new ArrayList<>();
 
-   public Doctor(String speciality , double consultantFee){
-        super(S)
+
+   public Doctor(StaffData d , String speciality , double consultantFee){
+        super(d);
         this.speciality=speciality;
         this.consultantFee=consultantFee;
         docSchedule = ScheduleBook.getDocSchedule(this);

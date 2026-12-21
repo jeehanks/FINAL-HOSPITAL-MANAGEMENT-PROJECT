@@ -24,14 +24,14 @@ public class personBuilder {
         return this;
 
     }
-    public personBuilder setDateOfBirth(String dateOfBirth){
+    public personBuilder setDateOfBirth(LocalDate dateOfBirth){
         this.dateOfBirth=dateOfBirth;
         return this;
 
     }
-    public Person build(){
-        return new Person(this.id, this.name, this.phone, this.address, this.dateOfBirth)
+    // public Person build(){
+    //     return new Person(this.id, this.name, this.phone, this.address, this.dateOfBirth);
 
-    }
+    // }
 
 }
