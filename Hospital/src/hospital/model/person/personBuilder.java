@@ -19,8 +19,19 @@ public class personBuilder {
         return this;
         
     }
-    public personBuilder setAddress(String){
-        
+    public personBuilder setAddress(String Address){
+        this.address=Address;
+        return this;
+
+    }
+    public personBuilder setDateOfBirth(String dateOfBirth){
+        this.dateOfBirth=dateOfBirth;
+        return this;
+
+    }
+    public Person build(){
+        return new Person(this.id, this.name, this.phone, this.address, this.dateOfBirth)
+
     }
 
 }
