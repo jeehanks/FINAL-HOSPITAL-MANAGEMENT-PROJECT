@@ -3,7 +3,7 @@ package src.hospital.gui;
 import src.hospital.Exception.HospitalException;
 import src.hospital.facade.HospitalFacade;
 import src.hospital.model.person.Patient;
-import src.hospital.model.person.Role;
+
 
 
 
