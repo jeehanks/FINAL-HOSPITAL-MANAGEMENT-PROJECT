@@ -24,6 +24,8 @@ public class HospitalFacade {
     private final QueueManagement queue;
     private final ConsultationManagement consultations;
     private final ReportManagement reports;
+    private final DepartmentManagement departments = new DepartmentManagement(); // M2
+    private final AppointmentManagement appointments = new AppointmentManagement(); // M2
 
     private HospitalFacade(AuthManagement auth, PatientManagement patients, StaffFactory factory, QueueManagement queue, ConsultationManagement consultations, ReportManagement reports) {
         this.auth = auth;
@@ -42,6 +44,8 @@ public class HospitalFacade {
         Repository<Staff> staffRepo = new FileRepository<>(dataDir + "/staff.dat");
         Repository<Patient> patientRepo = new FileRepository<>(dataDir + "/patients.dat");
         StaffFactory factory = new StaffFactory();
+        factory.register(Role.DOCTOR, d -> new Doctor(d, "", 0)); // M2: speciality and fee are set in DoctorDepartmentScreen
+        factory.register(Role.RECEPTIONIST, Receptionist::new); // M2
         AuthManagement auth = new AuthManagement(staffRepo, factory);
         auth.seedDefaultAdmin();
         Repository<Consultation> consultationRepo = new FileRepository<>(dataDir + "/consultations.dat");
@@ -90,5 +94,15 @@ public class HospitalFacade {
 
     public ReportManagement reports(){
         return reports;
+    }
+
+    // M2
+    public DepartmentManagement departments() {
+        return departments;
+    }
+
+    // M2
+    public AppointmentManagement appointments() {
+        return appointments;
     }
 }
