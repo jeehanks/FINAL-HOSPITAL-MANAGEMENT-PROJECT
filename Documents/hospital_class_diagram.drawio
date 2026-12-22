@@ -152,7 +152,7 @@
           <mxGeometry height="23" width="290" y="72" as="geometry" />
         </mxCell>
         <mxCell id="ICaJO9FvZSFvmwPNAjq3-51" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;" value="DepartmentManagement" vertex="1">
-          <mxGeometry height="155" width="290" x="1820.8148148148148" y="1263.4814814814813" as="geometry" />
+          <mxGeometry height="167" width="290" x="1820.8148148148148" y="1263.4814814814813" as="geometry" />
         </mxCell>
         <mxCell id="ICaJO9FvZSFvmwPNAjq3-52" parent="ICaJO9FvZSFvmwPNAjq3-51" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" value="-Repository&amp;lt;Department&amp;gt; departments&lt;br&gt;-Repository&amp;lt;Doctor&amp;gt; doctors" vertex="1">
           <mxGeometry height="38" width="290" y="26" as="geometry" />
@@ -160,8 +160,8 @@
         <mxCell id="ICaJO9FvZSFvmwPNAjq3-53" parent="ICaJO9FvZSFvmwPNAjq3-51" style="line;strokeWidth=1;fillColor=none;rotatable=0;html=1;" value="" vertex="1">
           <mxGeometry height="8" width="290" y="64" as="geometry" />
         </mxCell>
-        <mxCell id="ICaJO9FvZSFvmwPNAjq3-54" parent="ICaJO9FvZSFvmwPNAjq3-51" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" value="+addDepartment(String) Department&lt;br&gt;+addDoctor(Doctor, Department)&lt;br&gt;+editDoctor(Doctor)&lt;br&gt;+deactivateDoctor(Doctor)" vertex="1">
-          <mxGeometry height="83" width="290" y="72" as="geometry" />
+        <mxCell id="ICaJO9FvZSFvmwPNAjq3-54" parent="ICaJO9FvZSFvmwPNAjq3-51" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;div&gt;+findDepatrmentById(departmentId):Department&lt;/div&gt;&lt;div&gt;+getDoctorsByDepartmentId(int):ArrayList&amp;lt;Doctor&amp;gt;&lt;/div&gt;&lt;div&gt;+getDepartmentBydoctorId(Doctor):Department&lt;/div&gt;+addDepartment(String) Department&lt;br&gt;+addDoctor(Doctor, Department)&lt;br&gt;+deactivateDoctor(Doctor)" vertex="1">
+          <mxGeometry height="95" width="290" y="72" as="geometry" />
         </mxCell>
         <mxCell id="ICaJO9FvZSFvmwPNAjq3-55" parent="1" style="swimlane;swimlaneCorners=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;" value="Department" vertex="1">
           <mxGeometry height="105" width="290" x="2190.814814814815" y="1263.4814814814813" as="geometry" />
