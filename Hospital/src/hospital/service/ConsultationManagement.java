@@ -79,5 +79,7 @@ public class ConsultationManagement {
         return b.getCreatedAt().compareTo(a.getCreatedAt());
     }
 
-    
+    public int getCompletedCount(){
+        return repository.findAll().size();
+    }
 }

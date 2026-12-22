@@ -3,11 +3,13 @@ package hospital.facade;
 import hospital.model.person.*;
 import hospital.persistence.*;
 import hospital.security.*;
-import hospital.service.PatientManagement;
+import hospital.service.*;
+import hospital.service.PharmacyManagement;
 import hospital.model.clinical.*;
 import hospital.model.queue.QueueEntry;
 import hospital.service.ConsultationManagement;
 import hospital.service.QueueManagement;
+import hospital.service.ReportManagement;
 
 /**
  * FACADE pattern: the single entry point the GUI talks to. It wires
@@ -21,13 +23,15 @@ public class HospitalFacade {
     private final StaffFactory staffFactory;
     private final QueueManagement queue;
     private final ConsultationManagement consultations;
+    private final ReportManagement reports;
 
-    private HospitalFacade(AuthManagement auth, PatientManagement patients, StaffFactory factory, QueueManagement queue, ConsultationManagement consultations) {
+    private HospitalFacade(AuthManagement auth, PatientManagement patients, StaffFactory factory, QueueManagement queue, ConsultationManagement consultations, ReportManagement reports) {
         this.auth = auth;
         this.patients = patients;
         this.staffFactory = factory;
         this.queue = queue;
         this.consultations = consultations;
+        this.reports = reports;
     }
 
     /**
@@ -43,7 +47,11 @@ public class HospitalFacade {
         Repository<Consultation> consultationRepo = new FileRepository<>(dataDir + "/consultations.dat");
         QueueManagement queue = new QueueManagement();
         ConsultationManagement consultations = new ConsultationManagement(consultationRepo);
-        return new HospitalFacade(auth, new PatientManagement(patientRepo, auth), factory, queue, consultations);
+        PatientManagement patientService = new PatientManagement(patientRepo, auth);
+        PharmacyManagement pharmacy = new PharmacyManagement();
+        pharmacy.setInventory(new FileRepository<>(dataDir + "/medications.dat"));
+        ReportManagement reports = new ReportManagement(patientService, queue, consultations, pharmacy);
+        return new HospitalFacade(auth, patientService, factory, queue, consultations, reports);
     }
 
     public AuthManagement auth() {
@@ -78,5 +86,9 @@ public class HospitalFacade {
         Consultation c = consultations.complete(builder, prescription);
         queue.remove(entry);
         return c;
+    }
+
+    public ReportManagement reports(){
+        return reports;
     }
 }

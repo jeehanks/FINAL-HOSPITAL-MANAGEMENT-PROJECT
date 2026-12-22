@@ -142,4 +142,14 @@ public class QueueManagement {
         entries.remove(entry);
         notifyObservers();
     }
+
+    public int getWaitingCount(){
+        int count = 0;
+        for(QueueEntry e : entries){
+            if(e.getStatus() == QueueStatus.WAITING){
+                count++;
+            }
+        }
+        return count;
+    }
 }

@@ -1,9 +1,11 @@
 package hospital.model.pharmacy;
 
+import java.io.Serializable;
+
 import hospital.persistence.Identifiable;
 
 // Owner: Jehan
-public class Medication implements Identifiable {
+public class Medication implements Identifiable, Serializable {
     private String ID;
     private String name;
     private String category;
