@@ -73,5 +73,13 @@ public class DepartmentManagement {
         }
         return false;
     }
-}
 
+    // ---- added for the screens ----
+    public ArrayList<Department> getDepartments() {
+        return departments;
+    }
+
+    public ArrayList<Doctor> getDoctors() {
+        return doctors;
+    }
+}

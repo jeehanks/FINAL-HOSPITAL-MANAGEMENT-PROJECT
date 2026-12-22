@@ -1,6 +1,6 @@
 package hospital.service;
 
-import java.util.ArrayList;
+import java.util.Arrays;
 
 import hospital.model.appointment.Appointment;
 import hospital.model.appointment.TimeSlot;
@@ -45,22 +45,20 @@ public class ScheduleBook {
         int j= 0;
         for(int i =0; i<appoints.length; i++){
             if (appoints[i]==null){
-                j+=1;
                 freeSlots[j]= i ;
+                j+=1;
             }
         }
-        return freeSlots;
+        return Arrays.copyOf(freeSlots, j); // only the free ones, without the extra zeros
 
     }
 
     public static Appointment[] getDocSchedule(Doctor doctor) {
 
         Appointment[] docSchedule= new Appointment[appoints.length];
-        int j=0;
         for(int i =0; i<appoints.length; i++){
-            if (appoints[i].getDoctor().equals(doctor)){
-                j+=1;
-                docSchedule[j]=appoints[i];
+            if (appoints[i]!=null && appoints[i].getDoctor().equals(doctor)){
+                docSchedule[i]=appoints[i];
             }
         }
         return docSchedule;
@@ -69,7 +67,7 @@ public class ScheduleBook {
     public static boolean remove(Appointment appoint)
     {
         for (int i =0; i<appoints.length ;i++){
-            if (appoints[i].equals(appoint)){
+            if (appoints[i]!=null && appoints[i].equals(appoint)){
                 appoints[i]=null;
                 return true; 
 

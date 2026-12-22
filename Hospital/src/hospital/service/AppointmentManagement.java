@@ -24,11 +24,14 @@ public class AppointmentManagement {
     }
     public boolean reschedule(Appointment appoint){
         int[] freeSlots=ScheduleBook.getFreeSlots();
-        if (freeSlots.length!=0){
+        if (freeSlots.length!=0 && appoint.getStatus()==AppointmentStatus.BOOKED){
+            ScheduleBook.remove(appoint); // free the old slot
             ScheduleBook.addAppointmentAt(freeSlots[0],appoint );
+            appoint.setTimeSlot(freeSlots[0]);
+            return true;
         }
         
-        return true;
+        return false;
 
     }
     
@@ -44,15 +47,19 @@ public class AppointmentManagement {
         //if not available 
         //reschedule
         int[] freeSlots=ScheduleBook.getFreeSlots();
+        if (freeSlots.length==0)
+            return null; // all the slots are full
+        this.id +=1;
         Appointment appoint = new Appointment( this.id , freeSlots[0] , doctor , patient );
+        ScheduleBook.addAppointmentAt(freeSlots[0], appoint);
 
         return appoint;
         
 
     }
 
-    boolean cancel (Appointment appoint){
-        if (ScheduleBook.remove(appoint)){
+    public boolean cancel (Appointment appoint){
+        if (appoint.convertTo(AppointmentStatus.CANCELLED) && ScheduleBook.remove(appoint)){
             return true;
         }
         return false;

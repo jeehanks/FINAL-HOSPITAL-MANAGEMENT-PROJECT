@@ -2,9 +2,10 @@ package hospital.model.appointment;
 import hospital.model.appointment.*;
 import hospital.model.person.Doctor;
 import hospital.model.person.Patient;
+import java.io.Serializable;
 
 // Owner: M2
-public class Appointment {
+public class Appointment implements Serializable {
     private int id;
     private int timeSlot;
     private AppointmentStatus status = AppointmentStatus.BOOKED;
@@ -35,8 +36,13 @@ public class Appointment {
         return this.status;
     }
 
-    public boolean convertTo(AppointmentStatus status){
+    public void setTimeSlot(int timeSlot){
+        this.timeSlot=timeSlot;
+    }
 
+    public boolean convertTo(AppointmentStatus status){
+        if (!this.status.canMoveTo(status))
+            return false;
         this.status= status;
         return true;
 

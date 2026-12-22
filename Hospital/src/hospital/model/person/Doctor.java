@@ -41,10 +41,12 @@ public class Doctor extends Staff {
     }
 
     public Appointment[] getDocSchedule() {
+        docSchedule = ScheduleBook.getDocSchedule(this); // get the latest bookings
         return docSchedule;
     }
 
     public boolean isAvailable(int index) {
+        docSchedule = ScheduleBook.getDocSchedule(this); // get the latest bookings
         if (docSchedule == null || index < 0 || index >= docSchedule.length) {
             return false;
         }
@@ -52,5 +54,25 @@ public class Doctor extends Staff {
     }
     public void deactivate(){
      this.Active=false;
+    }
+
+    // ---- added ----
+    public void setSpeciality(String speciality) {
+        this.speciality = speciality;
+    }
+
+    public void setConsultantFee(double consultantFee) {
+        this.consultantFee = consultantFee;
+    }
+
+    // same id = same doctor (the file gives us a new copy of the doctor every time)
+    @Override
+    public boolean equals(Object other) {
+        return other instanceof Doctor && getId().equals(((Doctor) other).getId());
+    }
+
+    @Override
+    public int hashCode() {
+        return getId().hashCode();
     }
 }
