@@ -35,9 +35,10 @@ public class Appointment {
         return this.status;
     }
 
-    public void convertTo(AppointmentStatus status){
+    public boolean convertTo(AppointmentStatus status){
 
         this.status= status;
+        return true;
 
     }
     
