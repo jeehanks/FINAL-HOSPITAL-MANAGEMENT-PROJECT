@@ -7,7 +7,7 @@ import hospital.model.person.Patient;
 public class Appointment {
     private int id;
     private int timeSlot;
-    private AppointmentStatus status = BOOKED;
+    private AppointmentStatus status = AppointmentStatus.BOOKED;
     private Doctor doctor;
     private Patient patient;
 
@@ -35,9 +35,10 @@ public class Appointment {
         return this.status;
     }
 
-    public boolean convertTo(AppointmentStatus status){
+    public void convertTo(AppointmentStatus status){
 
         this.status= status;
+
     }
     
 }
