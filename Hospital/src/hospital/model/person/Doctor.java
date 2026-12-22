@@ -1,31 +1,38 @@
 package hospital.model.person;
-import hospital.model.appointment.Appointment;
-import hospital.model.appointment.TimeSlot;
-import hospital.service.ScheduleBook;
 
-import java.time.LocalDateTime;
-import java.util.ArrayList;
+import hospital.model.appointment.Appointment;
+import hospital.service.ScheduleBook;
 
 // Owner: M2
 public class Doctor extends Staff {
-   private String speciality;
-   private double consultantFee;
-   private Appointment[] docSchedule;
+    private String speciality;
+    private double consultantFee;
+    private int departmentId;
+    private Appointment[] docSchedule;
 
-
-   public Doctor(StaffData d , String speciality , double consultantFee ){
+    public Doctor(StaffData d, String speciality, double consultantFee) {
         super(d);
-        this.speciality=speciality;
-        this.consultantFee=consultantFee;
-        docSchedule = ScheduleBook.getDocSchedule(this);
+        this.speciality = speciality;
+        this.consultantFee = consultantFee;
+        this.docSchedule = ScheduleBook.getDocSchedule(this);
+    }
 
-   }
+    public int getDepartmentId() {
+        return departmentId;
+    }
 
-   public boolean isAvailable(int index){
-        if (docSchedule[index]== null){
-            return true;
+    public void setDepartmentId(int departmentId) {
+        this.departmentId = departmentId;
+    }
+
+    public Appointment[] getDocSchedule() {
+        return docSchedule;
+    }
+
+    public boolean isAvailable(int index) {
+        if (docSchedule == null || index < 0 || index >= docSchedule.length) {
+            return false;
         }
-
-        return true;
-   }
+        return docSchedule[index] == null;
+    }
 }
