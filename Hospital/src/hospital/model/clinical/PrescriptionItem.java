@@ -1,10 +1,11 @@
 package hospital.model.clinical;
 
+import java.io.Serializable;
 import hospital.Exception.ValidationException;
 import hospital.model.pharmacy.Medication;
 
 // Owner: M3
-public class PrescriptionItem {
+public class PrescriptionItem implements Serializable {
     private final Medication medication;
     private final String dosage;
     private final String frequency;

@@ -121,4 +121,25 @@ public class QueueManagement {
         entry.setStatus(QueueStatus.NO_RESPONSE);
         notifyObservers();
     }
+
+    public void markInConsultation(QueueEntry entry){
+        if(entry == null){
+            throw new ValidationException("Queue entry is required.");
+        }
+        if(entry.getStatus() != QueueStatus.CALLED){
+            throw new ValidationException("Only a called patient can enter consultation.");
+        }
+
+        entry.setStatus(QueueStatus.IN_CONSULTATION);
+        notifyObservers();
+    }
+
+    public void remove(QueueEntry entry){
+        if(entry == null){
+            throw new ValidationException("Queue entry is required.");
+        }
+
+        entries.remove(entry);
+        notifyObservers();
+    }
 }

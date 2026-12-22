@@ -31,6 +31,10 @@ public class Appointment {
          return this.patient;
     }
 
+    public AppointmentStatus getStatus(){
+        return this.status;
+    }
+
     public boolean convertTo(AppointmentStatus status){
 
         this.status= status;

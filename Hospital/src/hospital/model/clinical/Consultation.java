@@ -1,11 +1,14 @@
 package hospital.model.clinical;
 
+import hospital.persistence.Identifiable;
+import java.io.Serializable;
 import hospital.model.appointment.Appointment;
 import java.util.ArrayList;
 import java.util.List;
+import java.time.LocalDateTime;
 
 // Owner: M3
-public class Consultation {
+public class Consultation implements Identifiable, Serializable {
     private final String id;
     private final Appointment appointment;
     private final String bloodPressure;
@@ -17,6 +20,7 @@ public class Consultation {
     private final String notes;
     private final List<String> testsRequested;
     private Prescription prescription;
+    private final LocalDateTime createdAt;
 
     Consultation(ConsultationBuilder b){
         this.id = b.getId();
@@ -29,6 +33,7 @@ public class Consultation {
         this.diagnosis = b.getDiagnosis();
         this.notes = b.getNotes();
         this.testsRequested = b.getTestsRequested();
+        this.createdAt = LocalDateTime.now();
     }
 
     public String getId(){
@@ -64,6 +69,9 @@ public class Consultation {
     public List<String> getTestsRequested(){
         // copy, because lists are mutable
         return new ArrayList<>(testsRequested);
+    }
+    public LocalDateTime getCreatedAt(){
+        return createdAt;
     }
 
     public void setPrescription(Prescription prescription) {

@@ -1,11 +1,12 @@
 package hospital.model.clinical;
 
 import hospital.Exception.ValidationException;
+import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.List;
 
 // Owner: M3
-public class Prescription {
+public class Prescription implements Serializable{
     private final String id;
     private final List<PrescriptionItem> items = new ArrayList<>();
     private PrescriptionStatus status;
