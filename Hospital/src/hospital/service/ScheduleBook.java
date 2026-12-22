@@ -55,7 +55,7 @@ public class ScheduleBook {
 
     public static Appointment[] getDocSchedule(Doctor doctor) {
 
-        Appointment[] docSchedule= new Appointment[TimeSlot.value().length];
+        Appointment[] docSchedule= new Appointment[appoints.length];
         int j=0;
         for(int i =0; i<appoints.length; i++){
             if (appoints[i].getDoctor().equals(doctor)){
@@ -63,6 +63,7 @@ public class ScheduleBook {
                 docSchedule[j]=appoints[i];
             }
         }
+        return docSchedule;
     }
 
     public static boolean remove(Appointment appoint)

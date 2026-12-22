@@ -13,6 +13,9 @@ public class Department {
         this.id=id;
         this.name=name;
     }
+    public int getId(){
+        return this.id;
+    }
     public  ArrayList<Doctor> getDoctors(){
         return this.doctors;
     }

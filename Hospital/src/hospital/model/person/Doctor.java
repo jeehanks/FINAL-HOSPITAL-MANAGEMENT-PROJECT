@@ -17,6 +17,10 @@ public class Doctor extends Staff {
         this.consultantFee = consultantFee;
         this.docSchedule = ScheduleBook.getDocSchedule(this);
     }
+     @Override
+     public Role getRole() {
+     return Role.DOCTOR;
+     }
     public double getConsultantFee(){
      return consultantFee;
 
@@ -25,6 +29,9 @@ public class Doctor extends Staff {
      return speciality;
     }
 
+    public boolean getActivity(){
+     return Active;
+    }
     public int getDepartmentId() {
         return departmentId;
     }
