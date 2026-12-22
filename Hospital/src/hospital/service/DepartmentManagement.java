@@ -60,11 +60,18 @@ public class DepartmentManagement {
         return null;
     }
 
-    public void deactivateDoctor(){
+    public boolean deactivateDoctor(Doctor doctor){
         for (Doctor doc : doctors){
+            if (doc.equals(doctor)){
+                doc.deactivate();
+                return true;
+                
+            }
+            
+
 
         }
-
+        return false;
     }
 }
 

@@ -9,12 +9,20 @@ public class Doctor extends Staff {
     private double consultantFee;
     private int departmentId;
     private Appointment[] docSchedule;
+    private boolean Active=true;
 
     public Doctor(StaffData d, String speciality, double consultantFee) {
         super(d);
         this.speciality = speciality;
         this.consultantFee = consultantFee;
         this.docSchedule = ScheduleBook.getDocSchedule(this);
+    }
+    public double getConsultantFee(){
+     return consultantFee;
+
+    }
+    public String getSpeciality(){
+     return speciality;
     }
 
     public int getDepartmentId() {
@@ -34,5 +42,8 @@ public class Doctor extends Staff {
             return false;
         }
         return docSchedule[index] == null;
+    }
+    public void deactivate(){
+     this.Active=false;
     }
 }
