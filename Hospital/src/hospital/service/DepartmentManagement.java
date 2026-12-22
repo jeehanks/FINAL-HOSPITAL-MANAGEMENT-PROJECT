@@ -11,12 +11,12 @@ public class DepartmentManagement {
     private ArrayList<Department> departments = new ArrayList<>();
     private static int id;
 
-    public void addDepartment(String name){
-        this.id+=1;
-        Department deparment = new Department(this.id ,name);
-        this.departments.add(department);
-    }
 
+    public void addDepartment(String name) {
+            id += 1;
+            Department department = new Department(id, name);
+            departments.add(department);
+        }
     
     public boolean addDoctorToDepartment(Doctor doctor, int departmentId) {
         Department dept = findDepartmentById(departmentId);
@@ -59,5 +59,12 @@ public class DepartmentManagement {
         }
         return null;
     }
+
+    public void deactivateDoctor(){
+        for (Doctor doc : doctors){
+
+        }
+
+    }
 }
-}
+
