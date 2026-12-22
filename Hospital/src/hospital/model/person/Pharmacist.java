@@ -13,7 +13,7 @@ public class Pharmacist extends Staff {
 
     @Override
     public Role getRole() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+          return Role.PHARMACIST;
     }
    
     public boolean dispense(Prescription prescription, PharmacyManagement pharmacyManagement) {
